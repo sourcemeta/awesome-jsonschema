@@ -210,6 +210,14 @@
     An open standard by Anthropic that enables AI systems like large language models to integrate
     with external tools and data sources. MCP uses JSON-RPC 2.0 and JSON Schema for defining server
     capabilities
+- title: Open Genogram Notation
+  url: https://genogramai.com/notation
+  type: Related Specifications
+  level: intermediate
+  summary: >-
+    An open specification for genograms (multigenerational family diagrams used in family therapy,
+    social work, nursing and genetic counselling). It defines the Genogram JSON interchange format
+    with a JSON Schema (2020-12) and ships a validator and an SVG reference renderer
 - title: Agent2Agent Protocol (A2A)
   url: https://a2a-protocol.org
   type: Related Specifications
