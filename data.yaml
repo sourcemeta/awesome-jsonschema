@@ -811,3 +811,12 @@
     Mutation testing and discriminability checks for JSON Schema validators, gates, and metrics:
     deliberately damage an artefact and re-run the validator to expose mutations that escape, and
     flag measurements that cannot react differently to inputs they claim to distinguish
+- title: Building a Standard JSON Schema
+  url: https://drive.google.com/file/d/1kG_vd9rAqbUWKOVK0kZs0p9T_hBSroIc/view?usp=drivesdk
+  year: 2026
+  type: Videos
+  level: beginner
+  summary: >-
+    A short beginner video introducing how JSON Schema is written in JSON itself and walking
+    through five core keywords used in a standard schema: $schema, type, $id, title, and
+    description
