@@ -464,6 +464,13 @@
   type: Development Tools
   level: intermediate
   summary: A JSON editor and validator desktop application for Windows
+- title: Jsonic JSON Schema Generator
+  url: https://jsonic.io/json-schema-generator
+  type: Development Tools
+  level: beginner
+  summary: >-
+    Generate a draft-07 or 2020-12 JSON Schema from a sample JSON document in the browser, with
+    inferred types and required properties
 - title: Schema Gateway
   url: https://github.com/sravan27/schema-gateway
   type: Development Tools
