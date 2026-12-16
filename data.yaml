@@ -820,3 +820,11 @@
     A short beginner video introducing how JSON Schema is written in JSON itself and walking
     through five core keywords used in a standard schema: $schema, type, $id, title, and
     description
+- title: json-schema-from-sample
+  url: https://github.com/Sohailkakar/json-schema-from-sample
+  type: Development Tools
+  level: beginner
+  summary: >-
+    A TypeScript library that generates a JSON Schema (draft 2020-12 or draft-07) from one JSON
+    sample, reports every string format it guessed, and never invents limits such as enum,
+    minimum, or maxLength
