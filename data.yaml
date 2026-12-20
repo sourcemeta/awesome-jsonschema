@@ -218,6 +218,14 @@
     An open specification for genograms (multigenerational family diagrams used in family therapy,
     social work, nursing and genetic counselling). It defines the Genogram JSON interchange format
     with a JSON Schema (2020-12) and ships a validator and an SVG reference renderer
+- title: Reasoning Formats (DRF and CRF)
+  url: https://github.com/reasoning-formats/reasoning-formats
+  type: Related Specifications
+  level: intermediate
+  summary: >-
+    Vendor-neutral YAML/JSON formats for documenting decisions with explicit reasoning (Decision
+    Reasoning Format) and organizational context as a graph of entities (Context Reasoning Format).
+    Both are defined by JSON Schema (draft-07) documents registered in SchemaStore for editor validation
 - title: Agent2Agent Protocol (A2A)
   url: https://a2a-protocol.org
   type: Related Specifications
