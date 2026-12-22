@@ -218,6 +218,14 @@
     An open specification for genograms (multigenerational family diagrams used in family therapy,
     social work, nursing and genetic counselling). It defines the Genogram JSON interchange format
     with a JSON Schema (2020-12) and ships a validator and an SVG reference renderer
+- title: Open RTP Disclosure (open-rtp-spec)
+  url: https://github.com/slotaudit/open-rtp-spec
+  type: Related Specifications
+  level: intermediate
+  summary: >-
+    A draft open specification for /.well-known/rtp-disclosure.json, a file in which a licensed
+    online casino states the theoretical RTP (return to player) of the slot game versions it offers.
+    It defines the file with a JSON Schema (2020-12) and ships a validator
 - title: Agent2Agent Protocol (A2A)
   url: https://a2a-protocol.org
   type: Related Specifications
