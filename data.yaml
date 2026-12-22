@@ -503,6 +503,13 @@
   type: Development Tools
   level: intermediate
   summary: Convert a JSON Schema definition between specification versions
+- title: binorytools JSON to JSON Schema Generator
+  url: https://binorytools.com/tools/json-to-json-schema/
+  type: Development Tools
+  level: beginner
+  summary: >-
+    Generate a Draft 2020-12 JSON Schema from a JSON example in the browser, with properties and
+    required keys derived from the sample
 - title: Introducing SchemaVer for semantic versioning of schemas
   url: >-
     https://snowplowanalytics.com/blog/2014/05/13/introducing-schemaver-for-semantic-versioning-of-schemas/#feedback
