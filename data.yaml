@@ -828,3 +828,11 @@
     A short beginner video introducing how JSON Schema is written in JSON itself and walking
     through five core keywords used in a standard schema: $schema, type, $id, title, and
     description
+- title: SpecForge
+  url: https://specforge.dev/
+  type: Development Tools
+  level: intermediate
+  summary: >-
+    Browser-local OpenAPI 3.x, Swagger 2.0, and JSON Schema breaking-change diff studio with
+    circular $ref resolution, deterministic mock previews, and a zero-dependency MIT CLI
+    (specforge-openapi-cli) for CI/CD gates
