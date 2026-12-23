@@ -52,6 +52,7 @@ GitHub](https://github.com/sponsors/sourcemeta)**
 
 - [AlterSchema](https://alterschema.sourcemeta.com?utm_source=awesome-jsonschema) - Convert a JSON Schema definition between specification versions.
 - [Context.dev Extract API](https://www.context.dev/data/extract?utm_source=awesome-jsonschema) - Crawl a website and extract structured data matching a caller-defined JSON Schema.
+- [DevPenh](https://devpenh.com/tools/json-to-json-schema/?utm_source=awesome-jsonschema) - Infers a JSON Schema from sample documents, as draft 2020-12 or draft-07, and validates documents against it in the browser.
 - [JSON Schema CLI](https://github.com/sourcemeta/jsonschema?utm_source=awesome-jsonschema) - A comprehensive command-line tool for working with JSON Schema supporting formatting, linting, testing, bundling, and validation across all JSON Schema versions.
 - [JSONBuddy](https://www.json-buddy.com?utm_source=awesome-jsonschema) - A JSON editor and validator desktop application for Windows.
 - [Schema Gateway](https://github.com/sravan27/schema-gateway?utm_source=awesome-jsonschema) - Compile one JSON Schema into provider-ready request payloads for OpenAI, Gemini, Anthropic, and Ollama, then lint portability issues locally, in CI, or through a hosted API.
