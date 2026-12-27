@@ -828,3 +828,12 @@
     A short beginner video introducing how JSON Schema is written in JSON itself and walking
     through five core keywords used in a standard schema: $schema, type, $id, title, and
     description
+- title: TravelKit.dev Normalized Travel Schemas (v1)
+  url: https://travelkit.dev/schemas
+  type: Related Specifications
+  level: intermediate
+  summary: >-
+    An open-source (MIT) suite of 14 JSON Schema (2020-12) definitions normalizing travel domain
+    entities (flights, hotels, rooms, rates, offers, bookings, cancellation policies, rail
+    journeys, car rentals, activities, ancillaries, webhook events, and errors) with RFC 3339
+    offset timestamps, decimal-string ISO 4217 money, and a browser Draft 2020-12 validator
