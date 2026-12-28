@@ -511,6 +511,11 @@
   type: Development Tools
   level: intermediate
   summary: Convert a JSON Schema definition between specification versions
+- title: Infinio Tools JSON Schema Validator
+  url: https://infiniotools.com/dev/json-schema
+  type: Development Tools
+  level: beginner
+  summary: Validate JSON against a draft 2020-12 schema in the browser with an error path for each failure, check NDJSON in bulk, or generate a schema from sample JSON (remote $ref is not supported)
 - title: Introducing SchemaVer for semantic versioning of schemas
   url: >-
     https://snowplowanalytics.com/blog/2014/05/13/introducing-schemaver-for-semantic-versioning-of-schemas/#feedback
