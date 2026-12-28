@@ -837,3 +837,10 @@
     entities (flights, hotels, rooms, rates, offers, bookings, cancellation policies, rail
     journeys, car rentals, activities, ancillaries, webhook events, and errors) with RFC 3339
     offset timestamps, decimal-string ISO 4217 money, and a browser Draft 2020-12 validator
+- title: Open Home Quote Standard (OHQS v1)
+  url: https://github.com/instabids/open-home-quote-standard
+  type: Related Specifications
+  level: intermediate
+  summary: >-
+    An open Draft 2020-12 JSON Schema specification (MIT) and 47-pack bilingual (English and Spanish)
+    residential home-project scope form standard with Node.js and Python validation libraries.
