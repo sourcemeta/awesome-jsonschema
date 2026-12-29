@@ -844,3 +844,9 @@
   summary: >-
     An open Draft 2020-12 JSON Schema specification (MIT) and 47-pack bilingual (English and Spanish)
     residential home-project scope form standard with Node.js and Python validation libraries.
+- title: json-schema-rs
+  url: https://github.com/goddtriffin/json-schema-rs
+  type: Development Tools
+  level: intermediate
+  summary: >-
+    A JSON Schema validator, code generator and schema generator for Rust, with a CLI
