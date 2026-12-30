@@ -844,3 +844,11 @@
   summary: >-
     An open Draft 2020-12 JSON Schema specification (MIT) and 47-pack bilingual (English and Spanish)
     residential home-project scope form standard with Node.js and Python validation libraries.
+
+- title: TypeSnap
+  url: https://github.com/lang-d/typesnap
+  type: Development Tools
+  level: beginner
+  summary: >-
+    Local zero-dependency converter turning JSON Schema (Draft-07/2020-12), TypeScript interfaces,
+    and Zod schemas into editable Word (.docx) specs, 4-sheet Excel matrices, and Mermaid class diagrams
